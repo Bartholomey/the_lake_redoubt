@@ -392,7 +392,7 @@ The woman stays silent.
 
 Julija: “Like I said, I am a contessa!” She stands up, turning the woman who is sitting in the chair 
 around. She puts her hands on the place where her eyes are supposed to be. “Are you a contessa as well? 
-Or maybe you’re just a silly servant?”
+Or maybe just a silly servant?”
 
 **271**
 
