@@ -307,7 +307,7 @@ Julija: “Who are you?”
 
 **263**
 
-Julija: “Why do you look like me? And why is your hair so long? My hair is shoulder-length; why is your 
+Julija: “Why do you feel so similar to me? And why is your hair so long? My hair is shoulder-length; why is your 
 hair so long and not shoulder-length like my hair which is light brown or of the colour of pale wood just
 like yours ... and yet ... your hair reaches all the way down to your waist, and my hair is shoulder-length
 which is how things ... should be or not? What do you think?”
