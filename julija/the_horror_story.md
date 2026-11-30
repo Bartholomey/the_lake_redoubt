@@ -201,7 +201,7 @@ It’s over. Perhaps that day has come.
 
 A voice: “There has got to be a medical explanation ... no ... ?”
 
-“I’m anemic? But I used to have rosy finger-nails ... There was colour underneath ... Now it’s just white. Strange. Strange.
+“I’m anæmic? But I used to have rosy finger-nails ... There was colour underneath ... Now it’s just white. Strange. Strange.
 
 Yes ... today ... must be the day. I will go ... I will leave this absurdity ...” *Begins to shake.* “It’s so unreal. What is this existence ... I don’t understand.”
 
