@@ -202,7 +202,7 @@ The state symbols are revealed:
 
 ![The flag](/the_lake_redoubt/images/barve_Nadgospodarstva.png)
 
-![The flag_2](/the_lake_redoubt/images/barve_Nadgospodarstva_pdrbn.png
+![The flag_2](/the_lake_redoubt/images/barve_Nadgospodarstva_pdrbn.png)
 
 The battle version:
 
