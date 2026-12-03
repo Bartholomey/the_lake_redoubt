@@ -202,9 +202,13 @@ The state symbols are revealed:
 
 ![The flag](/the_lake_redoubt/images/barve_Nadgospodarstva.png)
 
+![The flag_2](/the_lake_redoubt/images/barve_Nadgospodarstva_pdrbn.png
+
 The battle version:
 
 ![The battle version](/the_lake_redoubt/images/smrt.png)
+
+![The battle version_2](/the_lake_redoubt/images/smrt_pdrbn.png)
 
 ### Nearing their destination
 
