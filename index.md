@@ -50,6 +50,7 @@ All characters, including the narrator, are fictional and do not represent the a
 - [Julija's Horror Story](julija/the_horror_story.md)
 - [The Next Chapter: To Fly Away](julija/the_next_chapter.md)
 - [Nadgospodarstvo](julija/nadgospodarstvo.md)
+- [Nadgospodarstvo II](julija/nadgospodarstvo_two.md)
   
 ---
 
