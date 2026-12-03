@@ -27,12 +27,12 @@ Okrog in okrog se zasuče moja glava in opazim temen gozd onstran široke reke. 
 hoče spregovoriti, se na dnu nekaj oglasi. Tam je lisica, ki išče hrano za svoje lisičke. S tačkama se 
 prisloni k drevesu, kar služi kot nekakšna oblika nemega nagovora, in tako nadaljuje:
 
-“Mrki popotnik, oh, mrki popotnik:<br> 
-Čemu tako visoko čepiš?<br>  
+“Mrki popotnik, oh, mrki popotnik:<br>
+Čemu tako visoko čepiš?<br>
 Mar si zaslužiš videti več kot mi?<br>
 
-Krilati tavalec, oh, krilati tavalec:<br> 
-Čemu tako resno v daljavo bolščiš?<br>  
+Krilati tavalec, oh, krilati tavalec:<br>
+Čemu tako resno v daljavo bolščiš?<br>
 Mar je –”<br>
 
 Julija: “Nobody wanted to hear that, you [erased] [erased] [erased]!!!”
