@@ -109,17 +109,17 @@ Neki nesrečni siromak, iz nekega obžalovanja vrednega razloga rojeni v enem od
 
 Bitja onstran belih zidov:<br>
 boginja podzemlja cel njihov rod<br>
-ob nastanku je preklela<br> 
+ob nastanku je preklela<br>
 in nad njimi razgrnila plašč svoje teme.<br>
-V njih tli šibkejša luč.<br> 
-Obsojeni so na neplodno rovanje<br> 
-do globokih globočin<br> 
-in za vedno so obtičala v svojih rovih.<br> 
-Toda moj plod<br>  
-s senco podzemelja<br> 
+V njih tli šibkejša luč.<br>
+Obsojeni so na neplodno rovanje<br>
+do globokih globočin<br>
+in za vedno so obtičala v svojih rovih.<br>
+Toda moj plod<br>
+s senco podzemelja<br>
 ni bil zaznamovan od rojstva<br>
 in na pot onstrancev se bo podal,<br>
-ko mu država dopusti ...  
+ko mu država dopusti ...
 
 
 S tem se konča prvi del.
