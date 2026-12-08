@@ -1,6 +1,6 @@
 ---
 prev: /the_lake_redoubt/julija/nadgospodarstvo.html
-next: /the_lake_redoubt/krepost/01_uvod.html
+next: /the_lake_redoubt/julija/nadgospodarstvo_three.html
 ---
 # Nadgospodarstvo II
 
