@@ -51,7 +51,8 @@ All characters, including the narrator, are fictional and do not represent the a
 - [The Next Chapter: To Fly Away](julija/the_next_chapter.md)
 - [Nadgospodarstvo](julija/nadgospodarstvo.md)
 - [Nadgospodarstvo II](julija/nadgospodarstvo_two.md)
-  
+- [Nadgospodarstvo III](julija/nadgospodarstvo_three.md)
+
 ---
 
 # The Lake Redoubt 
