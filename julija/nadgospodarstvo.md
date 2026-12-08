@@ -379,7 +379,7 @@ of people there – hearing a sad song, in particular its high-pitched female vo
 
 Gspdr.: “Physician! What is wrong with this woman?” 
 
-The Second-Class physician: “Hmmm, let me see.” He checks her heart. “Her heart is not beating!”
+The Second-Class physician: “H’mmm, let me see.” He checks her heart. “Her heart is not beating!”
 
 Julija opens her mouth; it presents the observers with a black-hole-like blackness.
 
