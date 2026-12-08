@@ -178,7 +178,7 @@ her eye-lashes? And will someone file an appeal? On the first count: we may neve
 
 **303**
 
-She is flying back, gliding above the rocky wasteland, and she is being accompanied by two heavily armed Second-Class *tacticoolniks** who constitute her provisional retinue and whom she suspects of having a homosexual relationship. Because she is the only high-ranking female in the whole of Nadgospodarstvo, a lot of the members of the First Class are baffled by her existence. (*The endless conflicts have turned war into a national sport; witness the emergence of such Second-Classniks. Dubbed *tacticoolniks,* they are encouraged and rewarded by their higher-ups to live-stream their exploits and boast of their kill-count. Some of them earn a fortune and even retire. Most of the ground forces of the *N-armada* remain idle.)
+She is flying back, gliding above the rocky wasteland, and she is being accompanied by two heavily armed Second-Class tacticoolniks* who constitute her provisional retinue and whom she suspects of having a homosexual relationship. Because she is the only high-ranking female in the whole of Nadgospodarstvo, a lot of the members of the First Class are baffled by her existence. (*The endless conflicts have turned war into a national sport; witness the emergence of such Second-Classniks. Dubbed *tacticoolniks,* they are encouraged and rewarded by their higher-ups to live-stream their exploits and boast of their kill-count. Some of them earn a fortune and even retire. Most of the ground forces of the *N-armada* remain idle.)
 
 **304**
 
@@ -277,11 +277,11 @@ Julija: “Ah ... no. The loop. It’s looping. Everything is looping. Nothing w
 Zarja intervenes from beyond the world, injecting a memory:
 
 <div style="text-align: center; white-space: pre; font-family: monospace; line-height: 1.3;">
-<span style="font-size: 0.3em;">(=^       .       ^=)</span>
-<span style="font-size: 0.45em;">(=^       .       ^=)</span>
-<span style="font-size: 0.6em;">(=^       .       ^=)</span>
-<span style="font-size: 0.8em;">(=^       .       ^=)</span>
-<span style="font-size: 1em;">(=^       .       ^=)</span>
+<span style="font-size: 0.3em;">(=^    .    ^=)</span>
+<span style="font-size: 0.45em;">(=^    .    ^=)</span>
+<span style="font-size: 0.6em;">(=^    .    ^=)</span>
+<span style="font-size: 0.8em;">(=^    .    ^=)</span>
+<span style="font-size: 1em;">(=^    .    ^=)</span>
 </div>
 
 Julija: “Nooooo! Myavava!! Those people who for some inexplicable reason separated me from her – I will make them pay!”
