@@ -45,7 +45,7 @@ Me: “Is your name Legion? You are many ... you are in many places at once ... 
 
 I merely smile at your question. Pause. Still smiling: “Imagine Julija lowering the drawbridge – opening the gates, that is, as we both know you have to take the ferry to reach the walls – I suppose I would rush to the armory and don her completely enclosed black-tinted, white-plumed full-plate yet flexible and surprisingly light armour, while saying, ‘What have you done?’ And after having prepared myself to stem the tide of your tiny, rat-like minions rushing through the opening with her golden longsword, I would be stomping and chopping them in half while fighting vertigo and Julija’s control; all engulfed in the sound of distorted, dissonant melodies. Eventually I would probably just fall on the ground and go, ‘Aaaaaaaaaaahh!’”
 
-*S. S. looks me straight in the eyes, as if he were frozen, and after fourteen seconds finally asks, “So ... shall we go to the armoury together?”*
+*S. S. looks me straight in the eyes, as if he were frozen, and after nine seconds finally asks, “So ... shall we go to the armoury together?”*
 
 Me: “Ha-ha-ha!!! No!! ... No! ... No ...” My expression becomes slightly serious.
 
