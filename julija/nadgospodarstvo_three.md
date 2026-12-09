@@ -240,7 +240,7 @@ It’s true: all they do is follow directives from the SPc which does all the he
 
 She closes her eyes and listens to the soothing sound of the suit’s motor: *vrrrrrrrrr...* Pursing her lips, she remembers what her fellow gospodar, the one who had taken her on that flight, told her: “It is imperative that the Second Class become unneeded by the eventual introduction of the Synthetic Pseudoconsciousness-run automatons. The Second Class in its current form is nothing but an enormous shelter for the homeless.”
 
-The plotted path leads them through a vast graveyard of shattered and once-imposing static-artillery pieces and fortifications. Julija looks like a cube with four limbs and a head.
+The plotted path leads them through a vast graveyard of shattered and once-imposing static-artillery pieces and fortifications. Julija looks like a brick with four limbs and a head.
 
 **306**
 
