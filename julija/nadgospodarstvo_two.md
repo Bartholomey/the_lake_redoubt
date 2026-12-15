@@ -80,7 +80,7 @@ Podobo prvega nadgospodarja v vsak mali in veliki stolp; njegov obraz naj sicer 
 
 **288**
 
-In glas vsake stare države bo zaklical, vendar nikogar od vaših ne bo. Prvak strmi navzdol: spake in cmerave pokveke plezajo, se zbadajo na trnju, opečejo na koprivi. In bodoči nadgospodar se ozre in vidi, da je vse njihovo vodstvo ničevo – ničevi so varovanci zemlje, življenja, ničevi: saj zavračajo duhovno besedo; nestanovitno je: saj je brez nadoblačnega varstva. Vaši vladarji sledijo nadoblačni besedi: zato so blaženi od nebesja. Naj stoji pod edinim pravim bogom neomajno Nadgospodarstvo. Naj se slišijo besede, hvalače edinega nebeškega miljenca: 
+In glas vsake stare države bo zaklical, vendar nikogar od vaših ne bo. Prvak strmi navzdol: spake in cmerave pokveke plezajo, se zbadajo na trnju, opečejo na koprivi. In bodoči nadgospodar se ozre in vidi, da je vse njihovo vodstvo ničevo – ničevi so varovanci zemlje, življenja, ničevi: saj zavračajo duhovno besedo; nestanovitno je: saj je brez nadoblačnega varstva. Vaši vladarji sledijo nadoblačni besedi: zato so blaženi od nebesja. Naj stoji pod edinim pravim bogom neomajno Nadgospodarstvo. Naj se slišijo besede, hvaleče edinega nebeškega miljenca: 
 
 *penetrator*,<br> 
 *dominator*, 
