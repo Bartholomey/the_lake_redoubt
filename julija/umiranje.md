@@ -38,7 +38,7 @@ Glas: “(Nedolžni) očesi izdajata (kažeta) tvoje dobro srce, ki v zameno ka�
 
 Gospodarica morilcu: “... In ni minil dan, da se ne bi zabaval ob umišljevanju novih in novih slik, v katerih ob strašnem režanju, smejanju kažeš svoje strupnike očem, ki so si po tvojem prepričanju prislužile biti priča srhljivi smrti njihove lastnice.”
 
-Dalje: “Tvoji so privrli pred obzidje mojega stolpiča in me, mene, zaspanko, z napol odprtima vekama zleknjeno na blazinjaku, obdolžili grajevrednih pogledov. Čemu? Mar jim je morala, ki si jih lasti in o kateri trdijo, da jih je poslala, trud in napor izplačala? Ne reci, da so vam bedniki namenili mučeniški izraz: oči, ki jih je bilo vredno opisati v tvoji boga smešeči brošuri ... Samaritan ... etična dolžnost? – Vaš novi bog, nekaj, čemur se po *njegovem* uboju voljno podrejate? Rdečina: protistava vaši zagonetni kalvariji.”
+Dalje: “Tvoji so privrli pred obzidje mojega stolpiča in me, mene, zaspanko, z napol odprtima vekama zleknjeno na blazinjaku, obdolžili grajevrednih pogledov. Čemu? Mar jim je morala, ki si jih lasti in o kateri trdijo, da jih je poslala, trud in napor izplačala? Ne reci, da so vam bedniki namenili mučeniški izraz: oči, ki jih je bilo vredno opisati v tvoji boga smešeči brošuri ... Samaritan ... etična dolžnost? – Vaš novi bog, nekaj, čemur se po *njegovem* uboju voljno podrejate? Rdečina: naj služi kot protistava vaši zagonetni kalvariji.”
 
 Glas: “Obstoj bogov izvira iz dolnjerazrednih množic in ne iz ljudi samega vrha, saj ste previsoko, vidite pa, da poleg vas samih tam nikogar ni ter ste ljubosumni, ko spodnje gledate častiti nekoga drugega, mu pripisovati moč, ki presega vašo lastno.”
 
