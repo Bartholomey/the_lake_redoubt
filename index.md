@@ -52,6 +52,7 @@ All characters, including the narrator, are fictional and do not represent the a
 - [Nadgospodarstvo](julija/nadgospodarstvo.md)
 - [Nadgospodarstvo II](julija/nadgospodarstvo_two.md)
 - [Nadgospodarstvo III](julija/nadgospodarstvo_three.md)
+- [Umiranje](julija/umiranje.md)
 
 ---
 
